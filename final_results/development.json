@@ -1,0 +1,1076 @@
+{
+  "selected": "efficiency",
+  "models": {
+    "midterm": {
+      "metrics": {
+        "samples": 6673,
+        "games": 10,
+        "exact_action_accuracy": 0.6280533493181477,
+        "action_type_accuracy": 0.9527948448973476,
+        "macro_f1_supported_types": 0.5811595522424264,
+        "macro_f1_fixed_11_types": 0.5811595522424264,
+        "supported_type_count": 11,
+        "balanced_accuracy_supported_types": 0.6515273205400675,
+        "legal_action_rate": 1.0,
+        "uniform_random_expected_exact_accuracy": 0.17984432387349383,
+        "per_action_type": {
+          "discard": {
+            "support": 5123,
+            "predicted": 5070,
+            "precision": 0.9954635108481262,
+            "recall": 0.9851649424165528,
+            "f1": 0.9902874521730599
+          },
+          "riichi_discard": {
+            "support": 79,
+            "predicted": 130,
+            "precision": 0.46153846153846156,
+            "recall": 0.759493670886076,
+            "f1": 0.5741626794258373
+          },
+          "pass": {
+            "support": 1112,
+            "predicted": 1231,
+            "precision": 0.8651502843216897,
+            "recall": 0.9577338129496403,
+            "f1": 0.9090909090909092
+          },
+          "chi": {
+            "support": 107,
+            "predicted": 21,
+            "precision": 0.2857142857142857,
+            "recall": 0.056074766355140186,
+            "f1": 0.09374999999999999
+          },
+          "pon": {
+            "support": 144,
+            "predicted": 110,
+            "precision": 0.7090909090909091,
+            "recall": 0.5416666666666666,
+            "f1": 0.6141732283464567
+          },
+          "daiminkan": {
+            "support": 1,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ankan": {
+            "support": 3,
+            "predicted": 6,
+            "precision": 0.3333333333333333,
+            "recall": 0.6666666666666666,
+            "f1": 0.4444444444444444
+          },
+          "kakan": {
+            "support": 5,
+            "predicted": 2,
+            "precision": 0.5,
+            "recall": 0.2,
+            "f1": 0.28571428571428575
+          },
+          "ron": {
+            "support": 52,
+            "predicted": 54,
+            "precision": 0.9629629629629629,
+            "recall": 1.0,
+            "f1": 0.9811320754716981
+          },
+          "tsumo": {
+            "support": 46,
+            "predicted": 46,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "abortive_draw": {
+            "support": 1,
+            "predicted": 3,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          }
+        },
+        "confusion_matrix": {
+          "discard": {
+            "discard": 5047,
+            "riichi_discard": 70,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 3,
+            "kakan": 1,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 2
+          },
+          "riichi_discard": {
+            "discard": 18,
+            "riichi_discard": 60,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 1,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "pass": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 1065,
+            "chi": 15,
+            "pon": 30,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 2,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "chi": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 100,
+            "chi": 6,
+            "pon": 1,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "pon": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 66,
+            "chi": 0,
+            "pon": 78,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "daiminkan": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 1,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "ankan": {
+            "discard": 1,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 2,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "kakan": {
+            "discard": 4,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 1,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "ron": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 52,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "tsumo": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 46,
+            "abortive_draw": 0
+          },
+          "abortive_draw": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 1
+          }
+        },
+        "by_decision_type": {
+          "self_draw": {
+            "samples": 5006,
+            "exact_action_accuracy": 0.5715141829804234
+          },
+          "response_to_discard": {
+            "samples": 1416,
+            "exact_action_accuracy": 0.8467514124293786
+          },
+          "after_call": {
+            "samples": 251,
+            "exact_action_accuracy": 0.5219123505976095
+          }
+        },
+        "opponent_riichi": {
+          "samples": 1200,
+          "exact_action_accuracy": 0.5775
+        }
+      },
+      "epoch": 6
+    },
+    "efficiency": {
+      "metrics": {
+        "samples": 6673,
+        "games": 10,
+        "exact_action_accuracy": 0.6587741645436835,
+        "action_type_accuracy": 0.9553424246965383,
+        "macro_f1_supported_types": 0.5672480662751764,
+        "macro_f1_fixed_11_types": 0.5672480662751764,
+        "supported_type_count": 11,
+        "balanced_accuracy_supported_types": 0.6367844689259647,
+        "legal_action_rate": 1.0,
+        "uniform_random_expected_exact_accuracy": 0.17984432387349383,
+        "per_action_type": {
+          "discard": {
+            "support": 5123,
+            "predicted": 5129,
+            "precision": 0.9918112692532658,
+            "recall": 0.9929728674604724,
+            "f1": 0.9923917284432306
+          },
+          "riichi_discard": {
+            "support": 79,
+            "predicted": 71,
+            "precision": 0.5774647887323944,
+            "recall": 0.5189873417721519,
+            "f1": 0.5466666666666666
+          },
+          "pass": {
+            "support": 1112,
+            "predicted": 1247,
+            "precision": 0.8580593424218124,
+            "recall": 0.9622302158273381,
+            "f1": 0.907164052564646
+          },
+          "chi": {
+            "support": 107,
+            "predicted": 14,
+            "precision": 0.2857142857142857,
+            "recall": 0.037383177570093455,
+            "f1": 0.06611570247933883
+          },
+          "pon": {
+            "support": 144,
+            "predicted": 101,
+            "precision": 0.7029702970297029,
+            "recall": 0.4930555555555556,
+            "f1": 0.5795918367346938
+          },
+          "daiminkan": {
+            "support": 1,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ankan": {
+            "support": 3,
+            "predicted": 6,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          },
+          "kakan": {
+            "support": 5,
+            "predicted": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ron": {
+            "support": 52,
+            "predicted": 54,
+            "precision": 0.9629629629629629,
+            "recall": 1.0,
+            "f1": 0.9811320754716981
+          },
+          "tsumo": {
+            "support": 46,
+            "predicted": 46,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "abortive_draw": {
+            "support": 1,
+            "predicted": 3,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          }
+        },
+        "confusion_matrix": {
+          "discard": {
+            "discard": 5087,
+            "riichi_discard": 30,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 2,
+            "kakan": 2,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 2
+          },
+          "riichi_discard": {
+            "discard": 37,
+            "riichi_discard": 41,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 1,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "pass": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 1070,
+            "chi": 10,
+            "pon": 30,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 2,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "chi": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 103,
+            "chi": 4,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "pon": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 73,
+            "chi": 0,
+            "pon": 71,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "daiminkan": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 1,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "ankan": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 3,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "kakan": {
+            "discard": 5,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "ron": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 52,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "tsumo": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 46,
+            "abortive_draw": 0
+          },
+          "abortive_draw": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 1
+          }
+        },
+        "by_decision_type": {
+          "self_draw": {
+            "samples": 5006,
+            "exact_action_accuracy": 0.609668397922493
+          },
+          "response_to_discard": {
+            "samples": 1416,
+            "exact_action_accuracy": 0.844632768361582
+          },
+          "after_call": {
+            "samples": 251,
+            "exact_action_accuracy": 0.5896414342629482
+          }
+        },
+        "opponent_riichi": {
+          "samples": 1200,
+          "exact_action_accuracy": 0.6066666666666667
+        }
+      },
+      "epoch": 7,
+      "history": [
+        0.620860182826315,
+        0.6361456616214596,
+        0.6488835606174135,
+        0.6470852689944553,
+        0.6541285778510415,
+        0.6523302862280833,
+        0.6587741645436835,
+        0.6508317098756181,
+        0.6550277236625206,
+        0.6472351266297017,
+        0.644088116289525,
+        0.6431889704780459
+      ]
+    },
+    "weighted": {
+      "metrics": {
+        "samples": 6673,
+        "games": 10,
+        "exact_action_accuracy": 0.6240071931664918,
+        "action_type_accuracy": 0.9468005394874869,
+        "macro_f1_supported_types": 0.5956507909562757,
+        "macro_f1_fixed_11_types": 0.5956507909562757,
+        "supported_type_count": 11,
+        "balanced_accuracy_supported_types": 0.7533010114235427,
+        "legal_action_rate": 1.0,
+        "uniform_random_expected_exact_accuracy": 0.17984432387349383,
+        "per_action_type": {
+          "discard": {
+            "support": 5123,
+            "predicted": 5021,
+            "precision": 0.998406691894045,
+            "recall": 0.9785282061292212,
+            "f1": 0.9883675078864352
+          },
+          "riichi_discard": {
+            "support": 79,
+            "predicted": 162,
+            "precision": 0.4382716049382716,
+            "recall": 0.8987341772151899,
+            "f1": 0.5892116182572613
+          },
+          "pass": {
+            "support": 1112,
+            "predicted": 1191,
+            "precision": 0.8681780016792612,
+            "recall": 0.9298561151079137,
+            "f1": 0.8979591836734694
+          },
+          "chi": {
+            "support": 107,
+            "predicted": 37,
+            "precision": 0.2972972972972973,
+            "recall": 0.102803738317757,
+            "f1": 0.15277777777777776
+          },
+          "pon": {
+            "support": 144,
+            "predicted": 134,
+            "precision": 0.6194029850746269,
+            "recall": 0.5763888888888888,
+            "f1": 0.5971223021582734
+          },
+          "daiminkan": {
+            "support": 1,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ankan": {
+            "support": 3,
+            "predicted": 13,
+            "precision": 0.23076923076923078,
+            "recall": 1.0,
+            "f1": 0.375
+          },
+          "kakan": {
+            "support": 5,
+            "predicted": 12,
+            "precision": 0.3333333333333333,
+            "recall": 0.8,
+            "f1": 0.47058823529411764
+          },
+          "ron": {
+            "support": 52,
+            "predicted": 54,
+            "precision": 0.9629629629629629,
+            "recall": 1.0,
+            "f1": 0.9811320754716981
+          },
+          "tsumo": {
+            "support": 46,
+            "predicted": 46,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "abortive_draw": {
+            "support": 1,
+            "predicted": 3,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          }
+        },
+        "confusion_matrix": {
+          "discard": {
+            "discard": 5013,
+            "riichi_discard": 91,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 9,
+            "kakan": 8,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 2
+          },
+          "riichi_discard": {
+            "discard": 7,
+            "riichi_discard": 71,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 1,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "pass": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 1034,
+            "chi": 26,
+            "pon": 50,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 2,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "chi": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 95,
+            "chi": 11,
+            "pon": 1,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "pon": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 61,
+            "chi": 0,
+            "pon": 83,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "daiminkan": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 1,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "ankan": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 3,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "kakan": {
+            "discard": 1,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 4,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "ron": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 52,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "tsumo": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 46,
+            "abortive_draw": 0
+          },
+          "abortive_draw": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 1
+          }
+        },
+        "by_decision_type": {
+          "self_draw": {
+            "samples": 5006,
+            "exact_action_accuracy": 0.5713144226927687
+          },
+          "response_to_discard": {
+            "samples": 1416,
+            "exact_action_accuracy": 0.8319209039548022
+          },
+          "after_call": {
+            "samples": 251,
+            "exact_action_accuracy": 0.50199203187251
+          }
+        },
+        "opponent_riichi": {
+          "samples": 1200,
+          "exact_action_accuracy": 0.5758333333333333
+        }
+      },
+      "epoch": 5,
+      "history": [
+        0.5753034617113741,
+        0.6105200059943054,
+        0.6178630301213847,
+        0.6195114641090964,
+        0.6240071931664918,
+        0.6198111793795894,
+        0.6216094710025476,
+        0.6217593286377942,
+        0.6240071931664918,
+        0.6097707178180728
+      ]
+    },
+    "history": {
+      "metrics": {
+        "samples": 6673,
+        "games": 10,
+        "exact_action_accuracy": 0.6412408212198412,
+        "action_type_accuracy": 0.9511464109096358,
+        "macro_f1_supported_types": 0.5648310747690078,
+        "macro_f1_fixed_11_types": 0.5648310747690078,
+        "supported_type_count": 11,
+        "balanced_accuracy_supported_types": 0.6380092935595941,
+        "legal_action_rate": 1.0,
+        "uniform_random_expected_exact_accuracy": 0.17984432387349383,
+        "per_action_type": {
+          "discard": {
+            "support": 5123,
+            "predicted": 5075,
+            "precision": 0.9958620689655172,
+            "recall": 0.9865313292992387,
+            "f1": 0.9911747401451265
+          },
+          "riichi_discard": {
+            "support": 79,
+            "predicted": 126,
+            "precision": 0.5,
+            "recall": 0.7974683544303798,
+            "f1": 0.6146341463414634
+          },
+          "pass": {
+            "support": 1112,
+            "predicted": 1202,
+            "precision": 0.8652246256239601,
+            "recall": 0.935251798561151,
+            "f1": 0.8988764044943819
+          },
+          "chi": {
+            "support": 107,
+            "predicted": 32,
+            "precision": 0.34375,
+            "recall": 0.102803738317757,
+            "f1": 0.15827338129496402
+          },
+          "pon": {
+            "support": 144,
+            "predicted": 129,
+            "precision": 0.6124031007751938,
+            "recall": 0.5486111111111112,
+            "f1": 0.5787545787545788
+          },
+          "daiminkan": {
+            "support": 1,
+            "predicted": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ankan": {
+            "support": 3,
+            "predicted": 5,
+            "precision": 0.4,
+            "recall": 0.6666666666666666,
+            "f1": 0.5
+          },
+          "kakan": {
+            "support": 5,
+            "predicted": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "ron": {
+            "support": 52,
+            "predicted": 53,
+            "precision": 0.9622641509433962,
+            "recall": 0.9807692307692307,
+            "f1": 0.9714285714285713
+          },
+          "tsumo": {
+            "support": 46,
+            "predicted": 46,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "abortive_draw": {
+            "support": 1,
+            "predicted": 3,
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1": 0.5
+          }
+        },
+        "confusion_matrix": {
+          "discard": {
+            "discard": 5054,
+            "riichi_discard": 63,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 2,
+            "kakan": 2,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 2
+          },
+          "riichi_discard": {
+            "discard": 15,
+            "riichi_discard": 63,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 1,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "pass": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 1040,
+            "chi": 21,
+            "pon": 49,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 2,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "chi": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 95,
+            "chi": 11,
+            "pon": 1,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "pon": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 65,
+            "chi": 0,
+            "pon": 79,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "daiminkan": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 1,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "ankan": {
+            "discard": 1,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 2,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "kakan": {
+            "discard": 5,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "ron": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 1,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 51,
+            "tsumo": 0,
+            "abortive_draw": 0
+          },
+          "tsumo": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 46,
+            "abortive_draw": 0
+          },
+          "abortive_draw": {
+            "discard": 0,
+            "riichi_discard": 0,
+            "pass": 0,
+            "chi": 0,
+            "pon": 0,
+            "daiminkan": 0,
+            "ankan": 0,
+            "kakan": 0,
+            "ron": 0,
+            "tsumo": 0,
+            "abortive_draw": 1
+          }
+        },
+        "by_decision_type": {
+          "self_draw": {
+            "samples": 5006,
+            "exact_action_accuracy": 0.5914902117459049
+          },
+          "response_to_discard": {
+            "samples": 1416,
+            "exact_action_accuracy": 0.8326271186440678
+          },
+          "after_call": {
+            "samples": 251,
+            "exact_action_accuracy": 0.5537848605577689
+          }
+        },
+        "opponent_riichi": {
+          "samples": 1200,
+          "exact_action_accuracy": 0.6125
+        }
+      },
+      "epoch": 10,
+      "history": [
+        0.5759028922523602,
+        0.6093211449123332,
+        0.6174134572156451,
+        0.6180128877566312,
+        0.6298516409411059,
+        0.6325490783755432,
+        0.6338977970927618,
+        0.6403416754083621,
+        0.6337479394575154,
+        0.6412408212198412,
+        0.6291023527648734,
+        0.6331485089165293,
+        0.6282032069533943,
+        0.630750786752585,
+        0.6265547729656826
+      ]
+    }
+  }
+}
