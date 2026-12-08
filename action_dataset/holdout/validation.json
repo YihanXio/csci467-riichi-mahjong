@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "samples_checked": 23881,
+  "split_counts": {
+    "test": 23881
+  },
+  "non_discard_observed_action_coverage": {
+    "chi": {
+      "observed": 372,
+      "retained": 372
+    },
+    "pon": {
+      "observed": 467,
+      "retained": 467
+    },
+    "daiminkan": {
+      "observed": 3,
+      "retained": 3
+    },
+    "ankan": {
+      "observed": 20,
+      "retained": 20
+    },
+    "kakan": {
+      "observed": 19,
+      "retained": 19
+    },
+    "riichi": {
+      "observed": 292,
+      "retained": 292
+    },
+    "win": {
+      "observed": 357,
+      "retained": 357
+    }
+  },
+  "checks": [
+    "unique IDs",
+    "disjoint original game splits",
+    "at least two unique actions",
+    "label membership",
+    "exact label provenance",
+    "pass resolution evidence",
+    "public-only history",
+    "independent visible-tile reconstruction",
+    "physical tile availability",
+    "hand sizes"
+  ]
+}
