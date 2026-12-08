@@ -1,0 +1,86 @@
+{
+  "input_sha256": "acf9f3ce5a2b9aa824763f7bf02fb6f19a2065ba4832f5ea8f9d1311e04fa211",
+  "source_games": 100,
+  "engine": "mjai==0.2.1 (mlibriichi)",
+  "riichi_candidates": "native engine action mask after a hypothetical reach event",
+  "samples": 58706,
+  "split_samples": {
+    "train": 46009,
+    "test": 6024,
+    "dev": 6673
+  },
+  "split_games": {
+    "train": 80,
+    "test": 10,
+    "dev": 10
+  },
+  "label_types": {
+    "train": {
+      "discard": 35508,
+      "pass": 7570,
+      "pon": 892,
+      "tsumo": 267,
+      "chi": 728,
+      "riichi_discard": 555,
+      "ankan": 36,
+      "ron": 415,
+      "abortive_draw": 9,
+      "daiminkan": 8,
+      "kakan": 21
+    },
+    "test": {
+      "discard": 4686,
+      "pass": 949,
+      "pon": 114,
+      "chi": 113,
+      "ron": 51,
+      "riichi_discard": 67,
+      "tsumo": 34,
+      "ankan": 6,
+      "abortive_draw": 2,
+      "kakan": 2
+    },
+    "dev": {
+      "discard": 5123,
+      "pass": 1112,
+      "pon": 144,
+      "riichi_discard": 79,
+      "chi": 107,
+      "ron": 52,
+      "tsumo": 46,
+      "kakan": 5,
+      "daiminkan": 1,
+      "ankan": 3,
+      "abortive_draw": 1
+    }
+  },
+  "decision_types": {
+    "self_draw": 44352,
+    "response_to_discard": 12256,
+    "after_call": 2098
+  },
+  "candidate_type_opportunities": {
+    "discard": 46450,
+    "chi": 7797,
+    "pass": 12256,
+    "pon": 4321,
+    "riichi_discard": 1975,
+    "tsumo": 347,
+    "ankan": 311,
+    "ron": 525,
+    "abortive_draw": 17,
+    "daiminkan": 225,
+    "kakan": 156
+  },
+  "audit": {
+    "own_windows": 49066,
+    "validated_candidate_actions": 530188,
+    "included": 58706,
+    "response_windows": 146121,
+    "excluded_forced_or_no_choice": 136121,
+    "excluded_censored_other_call": 174,
+    "excluded_censored_other_winner": 150,
+    "excluded_dora_timing_window": 36
+  },
+  "elapsed_seconds": 61.706626892089844
+}
